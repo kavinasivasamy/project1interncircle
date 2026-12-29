@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavi (Kavinasivasamy) — Developer Portfolio | ECE, AI &amp; IoT</title>
+  <meta name="description" content="Personal Developer Portfolio of Kavi (Kavinasivasamy), B.E. ECE student at V.S.B. Engineering College showcasing software development, AI, IoT, embedded systems, and hackathon projects.">
+  <meta name="author" content="Kavi (Kavinasivasamy)">
+  <meta name="theme-color" content="#050814">
+
+  <!-- Open Graph metadata for clean link previews on LinkedIn & GitHub -->
+  <meta property="og:title" content="Kavi (Kavinasivasamy) — Developer Portfolio">
+  <meta property="og:description" content="Aspiring Software Developer | ECE Student | AI &amp; IoT Enthusiast. Explore 19+ software, AI, embedded systems, and hackathon projects.">
+  <meta property="og:type" content="website">
+
+  <!-- Modern Typography (gracefully falls back to system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet (Pure CSS3 — Zero JS, Zero Frameworks) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Ambient CSS Background Layers -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-purple"></div>
+    <div class="bg-orb bg-orb-blue"></div>
+    <div class="bg-orb bg-orb-cyan"></div>
+  </div>
+
+  <!-- =========================================================
+       HEADER & RESPONSIVE NAVIGATION (Pure CSS Mobile Toggle)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Kavi Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">Kavi<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <!-- Pure CSS Checkbox Toggle for Mobile Navigation -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#exploring" class="nav-link">Exploring</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#hackathons" class="nav-link">Hackathons</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Technical Collaboration</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="gradient-text">Kavi.</span><br>
+            I Build Ideas Into Technology.
+          </h1>
+
+          <p class="hero-subtitle">
+            Electronics and Communication Engineering Student <span class="sep" aria-hidden="true">|</span>
+            Aspiring Software Developer <span class="sep" aria-hidden="true">|</span>
+            AI &amp; IoT Enthusiast
+          </p>
+
+          <p class="hero-description">
+            I'm passionate about building innovative software applications, AI-powered solutions, IoT systems and embedded technology projects. I enjoy exploring new technologies, solving real-world problems and turning creative ideas into practical solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <!-- Add a resume.pdf file in the project root and uncomment below when ready:
+            <a href="resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+            -->
+          </div>
+
+          <div class="hero-meta">
+            <a href="https://github.com/kavinasivasamy" target="_blank" rel="noopener noreferrer" class="meta-link" aria-label="GitHub profile of Kavi">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>github.com/kavinasivasamy</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kavina-sivasamy-9b7280379/" target="_blank" rel="noopener noreferrer" class="meta-link" aria-label="LinkedIn profile of Kavi">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Tamil Nadu, India</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Stylized Developer Profile & Engineering Snapshot Card -->
+        <aside class="hero-visual" aria-label="Developer profile summary">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="terminal-title">kavi_profile.json</span>
+              <span class="terminal-lang">READONLY</span>
+            </div>
+            <div class="terminal-body">
+              <pre><code><span class="tok-brace">{</span>
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Kavi (Kavinasivasamy)"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.E. ECE (2024–2028)"</span>,
+  <span class="tok-key">"college"</span>: <span class="tok-str">"V.S.B. Engineering College"</span>,
+  <span class="tok-key">"cgpa"</span>: <span class="tok-num">8.54</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Tamil Nadu, India"</span>,
+  <span class="tok-key">"focus"</span>: <span class="tok-brace">[</span>
+    <span class="tok-str">"Software Development"</span>,
+    <span class="tok-str">"AI Applications"</span>,
+    <span class="tok-str">"IoT &amp; Embedded Systems"</span>
+  <span class="tok-brace">]</span>,
+  <span class="tok-key">"core_stack"</span>: <span class="tok-brace">[</span><span class="tok-str">"Java"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"SQL"</span>, <span class="tok-str">"ESP32"</span><span class="tok-brace">]</span>
+<span class="tok-brace">}</span></code></pre>
+            </div>
+            <div class="terminal-footer">
+              <div class="snapshot-chip">
+                <span class="chip-value">19</span>
+                <span class="chip-label">Cataloged Projects</span>
+              </div>
+              <div class="snapshot-chip">
+                <span class="chip-value">8.54</span>
+                <span class="chip-label">Current CGPA</span>
+              </div>
+              <div class="snapshot-chip">
+                <span class="chip-value">4</span>
+                <span class="chip-label">Tech Domains</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-pill floating-pill-top" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+            <span>ESP32 &amp; IoT Systems</span>
+          </div>
+
+          <div class="floating-pill floating-pill-bottom" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Software &amp; AI Solutions</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">About Me</span>
+          <h2 id="about-heading" class="section-title">Bridging <span class="gradient-text">Hardware &amp; Software</span> to Solve Real Problems</h2>
+          <p class="section-subtitle">
+            An engineering student driven by curiosity, practical building, and continuous technical growth.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative card-surface">
+            <p class="lead-text">
+              I'm <strong>Kavi (Kavinasivasamy)</strong>, a B.E. Electronics and Communication Engineering student at <strong>V.S.B. Engineering College</strong> (2024–2028) with a CGPA of <strong>8.54</strong>, based in Tamil Nadu, India.
+            </p>
+            <p>
+              Alongside my core foundation in electronics and embedded systems, I have a strong interest in <strong>software development and programming</strong>—building structured problem-solving skills with Java, Python, SQL, HTML5, and CSS3 while exploring web frameworks like Flask, FastAPI, and Streamlit.
+            </p>
+            <p>
+              What excites me most is connecting intelligent software with the physical world: from <strong>AI-powered learning, security, and requirement-analysis platforms</strong> to <strong>ESP32-based IoT monitoring, electric vehicle safety telemetry, and assistive hardware systems</strong>.
+            </p>
+            <p>
+              Through hackathons and independent technical project development, I actively turn early ideas into structured concepts, working prototypes, and real-world problem-solving tools—learning something new with every build and continuously sharpening my engineering depth.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-card card-surface">
+              <div class="icon-box icon-purple" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Software &amp; Web Development</h3>
+                <p>Writing clean code in Java, Python, and SQL while building responsive web interfaces using semantic HTML5 and CSS3.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card card-surface">
+              <div class="icon-box icon-blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 3 3v1a3 3 0 0 1-1.2 2.4L17 14v2a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-2l-.8-.6A3 3 0 0 1 5 11v-1a3 3 0 0 1 3-3V6a4 4 0 0 1 4-4z"></path>
+                  <line x1="9" y1="22" x2="15" y2="22"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>AI-Powered Solutions</h3>
+                <p>Exploring practical AI workflows for document learning, requirement analysis, campus safety, career guidance, and healthcare triage.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card card-surface">
+              <div class="icon-box icon-cyan" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>IoT &amp; Embedded Systems</h3>
+                <p>Designing sensor-driven systems with ESP32, Arduino, and Wokwi simulation for EV monitoring, assistive tech, and safety alerts.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card card-surface">
+              <div class="icon-box icon-violet" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Hackathons &amp; Continuous Learning</h3>
+                <p>Rapidly translating real-world problem statements into structured concepts and prototypes while constantly growing technical skills.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FEATURED FLAGSHIP PROJECTS (Special Visual Importance)
+         ========================================================= -->
+    <section id="featured" class="section section-alt" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Spotlight</span>
+          <h2 id="featured-heading" class="section-title">Featured <span class="gradient-text">Technical Projects</span></h2>
+          <p class="section-subtitle">
+            Five flagship builds highlighting my focus across embedded safety engineering, AI productivity platforms, and assistive IoT.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Featured 1 (Wide Hero Card): Smart EV -->
+          <article class="featured-card featured-card-wide">
+            <div class="featured-visual visual-ev" aria-hidden="true">
+              <div class="visual-pattern"></div>
+              <div class="visual-emblem">
+                <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <div class="visual-metrics">
+                <span>TEMP</span>
+                <span>VOLT</span>
+                <span>CURR</span>
+                <span>OLED</span>
+              </div>
+            </div>
+            <div class="featured-body">
+              <div class="card-top-row">
+                <span class="domain-tag domain-iot">Embedded Systems &amp; IoT</span>
+                <span class="status-badge status-prototype">Prototype</span>
+              </div>
+              <h3>Smart EV Multi-System Health Monitoring and Predictive Safety Alert System</h3>
+              <p>
+                An ESP32-based electric vehicle monitoring project engineered to track battery, motor, motor controller, and electrical system health in real time. Designed to detect abnormal operating conditions early and notify riders immediately through multi-channel hardware alerts.
+              </p>
+              <ul class="feature-points">
+                <li>Monitors temperature, voltage, and current across core EV subsystems</li>
+                <li>Rule-based fault detection for overheating and electrical anomalies</li>
+                <li>On-board OLED status display, LED indicators, and buzzer safety alerts</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tech-tag">ESP32</span>
+                <span class="tech-tag">Embedded C/C++</span>
+                <span class="tech-tag">Sensors</span>
+                <span class="tech-tag">OLED Display</span>
+                <span class="tech-tag">LED &amp; Buzzer</span>
+                <span class="tech-tag">Wokwi Simulation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 2: Intel Read AI -->
+          <article class="featured-card">
+            <div class="featured-body">
+              <div class="card-top-row">
+                <span class="domain-tag domain-ai">Software &amp; AI</span>
+                <span class="status-badge status-in-progress">In Progress</span>
+              </div>
+              <h3>Intel Read AI</h3>
+              <p>
+                An AI-powered document learning platform built to make dense PDFs effortless to study. Converts PDF documents into simplified notes, explains difficult vocabulary, supports translations, voice reading, interactive quizzes, bookmarks, and AI-based doubt clarification.
+              </p>
+              <div class="tag-list">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">AI / NLP</span>
+                <span class="tech-tag">PDF Processing</span>
+                <span class="tech-tag">Translation</span>
+                <span class="tech-tag">Voice Reading</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 3: Smart Blind Stick -->
+          <article class="featured-card">
+            <div class="card-top-row">
+              <span class="domain-tag domain-iot">Assistive IoT &amp; ECE</span>
+              <span class="status-badge status-prototype">Prototype</span>
+            </div>
+            <h3>Smart Blind Stick</h3>
+            <p>
+              An assistive IoT-based navigation system created to improve independent mobility for visually impaired users. Integrates ultrasonic/hazard sensors, GPS tracking, and alert mechanisms to detect obstacles and potholes in the user's path early.
+            </p>
+            <div class="tag-list">
+              <span class="tech-tag">IoT</span>
+              <span class="tech-tag">Microcontroller</span>
+              <span class="tech-tag">Sensors</span>
+              <span class="tech-tag">GPS</span>
+              <span class="tech-tag">Alert System</span>
+            </div>
+          </article>
+
+          <!-- Featured 4: AutoResQ -->
+          <article class="featured-card">
+            <div class="card-top-row">
+              <span class="domain-tag domain-iot">Safety IoT &amp; ECE</span>
+              <span class="status-badge status-concept">Concept</span>
+            </div>
+            <h3>AutoResQ – Automatic Accident Detection &amp; Emergency Response System</h3>
+            <p>
+              A smart two-wheeler safety concept utilizing motion/impact sensors and GPS modules to detect potential bike accidents automatically and dispatch emergency alerts containing accurate location information to speed up response times.
+            </p>
+            <div class="tag-list">
+              <span class="tech-tag">ESP32 / Arduino</span>
+              <span class="tech-tag">Impact Sensors</span>
+              <span class="tech-tag">GPS</span>
+              <span class="tech-tag">Emergency Alerts</span>
+            </div>
+          </article>
+
+          <!-- Featured 5: BriefReady AI -->
+          <article class="featured-card">
+            <div class="card-top-row">
+              <span class="domain-tag domain-ai">Software &amp; AI</span>
+              <span class="status-badge status-concept">Concept</span>
+            </div>
+            <h3>BriefReady AI</h3>
+            <p>
+              An AI-powered project requirement analyzer developed for the Code Astra hackathon concept track. Converts unstructured client requests into structured project briefs, flags missing requirements, detects ambiguity, and generates targeted clarification questions.
+            </p>
+            <div class="tag-list">
+              <span class="tech-tag">AI Workflows</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Requirement Analysis</span>
+              <span class="tech-tag">Code Astra</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         COMPLETE PROJECTS PORTFOLIO (All 19 Projects + CSS Filter)
+         ========================================================= -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Full Portfolio Directory</span>
+          <h2 id="projects-heading" class="section-title">All <span class="gradient-text">19 Projects &amp; Concepts</span></h2>
+          <p class="section-subtitle">
+            A transparent catalog spanning software engineering, AI applications, embedded systems, IoT prototypes, and hackathon innovation concepts.
+          </p>
+        </div>
+
+        <!-- Honest Project Status Legend -->
+        <div class="status-legend" aria-label="Project status key">
+          <span class="legend-label">Status Key:</span>
+          <span class="status-badge status-completed">Completed</span>
+          <span class="status-badge status-prototype">Prototype</span>
+          <span class="status-badge status-in-progress">In Progress</span>
+          <span class="status-badge status-concept">Concept</span>
+          <span class="legend-note">
+            Public code repositories are added directly on
+            <a href="https://github.com/kavinasivasamy" target="_blank" rel="noopener noreferrer">GitHub</a>
+            as projects are published.
+          </span>
+        </div>
+
+        <!-- Pure CSS Interactive Category Filter -->
+        <div class="directory-filter-wrap">
+          <input class="filter-radio" type="radio" name="project-filter" id="filter-all" checked>
+          <input class="filter-radio" type="radio" name="project-filter" id="filter-software">
+          <input class="filter-radio" type="radio" name="project-filter" id="filter-iot">
+          <input class="filter-radio" type="radio" name="project-filter" id="filter-concepts">
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <label for="filter-all" class="filter-pill">All Projects <span class="pill-count">19</span></label>
+            <label for="filter-software" class="filter-pill">Software &amp; AI <span class="pill-count">9</span></label>
+            <label for="filter-iot" class="filter-pill">IoT &amp; Embedded <span class="pill-count">6</span></label>
+            <label for="filter-concepts" class="filter-pill">Innovation Concepts <span class="pill-count">4</span></label>
+          </div>
+
+          <!-- A. SOFTWARE AND AI PROJECTS (9) -->
+          <div class="project-group" data-group="software">
+            <div class="group-heading">
+              <span class="group-index">A</span>
+              <div>
+                <h3>Software and AI Projects</h3>
+                <p>Web applications, AI productivity tools, document intelligence, and campus-focused software solutions.</p>
+              </div>
+            </div>
+
+            <div class="projects-grid">
+              <!-- 01 -->
+              <article class="project-card is-featured">
+                <div class="project-card-head">
+                  <span class="project-num">01</span>
+                  <div class="badge-group">
+                    <span class="featured-flag">Featured</span>
+                    <span class="status-badge status-in-progress">In Progress</span>
+                  </div>
+                </div>
+                <h4>Intel Read AI</h4>
+                <p>AI-powered document learning platform converting PDFs into simplified notes with word explanations, translations, voice reading, quizzes, bookmarks, and AI doubt clarification.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">AI / NLP</span>
+                  <span class="tech-tag">PDF Learning</span>
+                  <span class="tech-tag">Translation</span>
+                </div>
+              </article>
+
+              <!-- 02 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">02</span>
+                  <span class="status-badge status-prototype">Prototype</span>
+                </div>
+                <h4>EduShield 360</h4>
+                <p>AI-powered campus security solution designed to strengthen college safety through intelligent monitoring, incident awareness, and streamlined security management.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">AI Monitoring</span>
+                  <span class="tech-tag">Campus Safety</span>
+                  <span class="tech-tag">Web App</span>
+                </div>
+              </article>
+
+              <!-- 03 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">03</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>NexusTiQ 24</h4>
+                <p>Healthcare triage platform designed to assist structured patient assessment and intelligent healthcare prioritization so urgent cases are surfaced faster.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">HealthTech</span>
+                  <span class="tech-tag">AI Triage</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+              </article>
+
+              <!-- 04 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">04</span>
+                  <span class="status-badge status-in-progress">In Progress</span>
+                </div>
+                <h4>CampusPulse AI</h4>
+                <p>Intelligent college notice management platform that extracts key details, eligibility rules, student tasks, and calendar reminders from PDF and image notices with Tamil and English support.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">OCR / AI</span>
+                  <span class="tech-tag">Tamil &amp; English</span>
+                  <span class="tech-tag">FastAPI / Flask</span>
+                </div>
+              </article>
+
+              <!-- 05 -->
+              <article class="project-card is-featured">
+                <div class="project-card-head">
+                  <span class="project-num">05</span>
+                  <div class="badge-group">
+                    <span class="featured-flag">Featured</span>
+                    <span class="status-badge status-concept">Concept</span>
+                  </div>
+                </div>
+                <h4>BriefReady AI</h4>
+                <p>AI-powered project requirement analyzer converting client requests into structured briefs, highlighting missing specs, flagging ambiguity, and generating clarification questions.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">AI Analysis</span>
+                  <span class="tech-tag">Product Ops</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+              </article>
+
+              <!-- 06 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">06</span>
+                  <span class="status-badge status-in-progress">In Progress</span>
+                </div>
+                <h4>SkillPath AI</h4>
+                <p>AI-powered career roadmap platform helping students identify skill gaps, explore suitable career paths, receive personalized learning roadmaps, and track progress over time.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">EdTech AI</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Streamlit</span>
+                </div>
+              </article>
+
+              <!-- 07 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">07</span>
+                  <span class="status-badge status-in-progress">In Progress</span>
+                </div>
+                <h4>Naviguard AI</h4>
+                <p>AI-based web security and safe navigation project focused on analyzing web risks and supporting safer online browsing decisions for everyday users.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Web Security</span>
+                  <span class="tech-tag">AI</span>
+                  <span class="tech-tag">Browser Safety</span>
+                </div>
+              </article>
+
+              <!-- 08 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">08</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>LocalKart / Locall</h4>
+                <p>Local shopping and discovery platform designed to connect users with nearby stores, local product listings, and accessible neighborhood shopping information.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Web Platform</span>
+                  <span class="tech-tag">Local Commerce</span>
+                  <span class="tech-tag">SQL</span>
+                </div>
+              </article>
+
+              <!-- 09 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">09</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>Swiggy Campus Innovation</h4>
+                <p>Student-focused food discovery and group-ordering concept enabling college students to explore local restaurants, share offers, and coordinate group orders easily.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Product Concept</span>
+                  <span class="tech-tag">Campus UX</span>
+                  <span class="tech-tag">Group Ordering</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- B. EMBEDDED SYSTEMS, IOT AND ECE PROJECTS (6) -->
+          <div class="project-group" data-group="iot">
+            <div class="group-heading">
+              <span class="group-index">B</span>
+              <div>
+                <h3>Embedded Systems, IoT and ECE Projects</h3>
+                <p>Hardware-software prototypes and sensor-driven concepts spanning EV diagnostics, assistive mobility, agriculture, and safety.</p>
+              </div>
+            </div>
+
+            <div class="projects-grid">
+              <!-- 10 -->
+              <article class="project-card is-featured">
+                <div class="project-card-head">
+                  <span class="project-num">10</span>
+                  <div class="badge-group">
+                    <span class="featured-flag">Featured</span>
+                    <span class="status-badge status-prototype">Prototype</span>
+                  </div>
+                </div>
+                <h4>Smart EV Multi-System Health Monitoring &amp; Predictive Safety Alert System</h4>
+                <p>ESP32-based EV monitoring system tracking battery, motor, motor controller, and electrical health via temperature, voltage, and current sensors with fault detection, OLED display, LEDs, and buzzer alerts.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">ESP32</span>
+                  <span class="tech-tag">Sensors</span>
+                  <span class="tech-tag">OLED</span>
+                  <span class="tech-tag">EV Safety</span>
+                </div>
+              </article>
+
+              <!-- 11 -->
+              <article class="project-card is-featured">
+                <div class="project-card-head">
+                  <span class="project-num">11</span>
+                  <div class="badge-group">
+                    <span class="featured-flag">Featured</span>
+                    <span class="status-badge status-prototype">Prototype</span>
+                  </div>
+                </div>
+                <h4>Smart Blind Stick</h4>
+                <p>Assistive IoT navigation system helping visually impaired individuals detect obstacles and potholes using onboard sensors, GPS tracking, and immediate feedback alerts.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">IoT</span>
+                  <span class="tech-tag">Assistive Tech</span>
+                  <span class="tech-tag">GPS</span>
+                  <span class="tech-tag">Sensors</span>
+                </div>
+              </article>
+
+              <!-- 12 -->
+              <article class="project-card is-featured">
+                <div class="project-card-head">
+                  <span class="project-num">12</span>
+                  <div class="badge-group">
+                    <span class="featured-flag">Featured</span>
+                    <span class="status-badge status-concept">Concept</span>
+                  </div>
+                </div>
+                <h4>AutoResQ – Automatic Accident Detection &amp; Emergency Response System</h4>
+                <p>Smart bike accident detection concept combining impact/motion sensors and GPS to recognize severe crashes and automatically trigger emergency alerts with location data.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Embedded</span>
+                  <span class="tech-tag">GPS</span>
+                  <span class="tech-tag">Safety Alerts</span>
+                </div>
+              </article>
+
+              <!-- 13 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">13</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>Yuva Yodha – AI Environmental Intelligence Network</h4>
+                <p>Distributed environmental monitoring concept utilizing ESP32, LoRa communication, and solar-powered weather monitoring pods to gather and transmit field telemetry.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">ESP32</span>
+                  <span class="tech-tag">LoRa</span>
+                  <span class="tech-tag">Solar IoT</span>
+                  <span class="tech-tag">AI</span>
+                </div>
+              </article>
+
+              <!-- 14 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">14</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>AI Crop Water Management</h4>
+                <p>Smart agriculture concept designed to monitor crop and soil conditions using environmental sensors to guide more efficient, data-informed irrigation and water usage.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">AgriTech</span>
+                  <span class="tech-tag">Soil Sensors</span>
+                  <span class="tech-tag">IoT</span>
+                </div>
+              </article>
+
+              <!-- 15 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">15</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>ColdGuard AI</h4>
+                <p>IoT-based cold-storage monitoring concept focused on tracking storage conditions continuously and flagging abnormal environmental fluctuations to reduce spoilage risk.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">IoT</span>
+                  <span class="tech-tag">Env Sensors</span>
+                  <span class="tech-tag">Anomaly Detection</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- C. ADDITIONAL INNOVATION AND HACKATHON CONCEPTS (4) -->
+          <div class="project-group" data-group="concepts">
+            <div class="group-heading">
+              <span class="group-index">C</span>
+              <div>
+                <h3>Additional Innovation and Hackathon Concepts</h3>
+                <p>Early-stage resilience, disaster-awareness, road safety, and smart-energy system architectures explored for hackathons.</p>
+              </div>
+            </div>
+
+            <div class="projects-grid projects-grid-2">
+              <!-- 16 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">16</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>FloodMind</h4>
+                <p>Hyperlocal flood prediction AI concept created for UNIVION CHRONOS DE NOVO, aimed at supporting flood-risk awareness and early warning through environmental and location-based insights.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">AI Concept</span>
+                  <span class="tech-tag">Early Warning</span>
+                  <span class="tech-tag">Location Data</span>
+                </div>
+              </article>
+
+              <!-- 17 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">17</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>AI Smart Road Accident Prevention System</h4>
+                <p>Intelligent road safety concept integrating sensors, ESP32 microcontrollers, and risk monitoring logic to identify potential accident-prone situations before collisions occur.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">ESP32</span>
+                  <span class="tech-tag">Sensors</span>
+                  <span class="tech-tag">Risk Monitoring</span>
+                </div>
+              </article>
+
+              <!-- 18 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">18</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>AI Smart Energy Monitoring System</h4>
+                <p>Smart energy tracking concept designed to monitor electricity consumption patterns and detect unusual usage spikes to encourage efficiency and preventive maintenance.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Energy IoT</span>
+                  <span class="tech-tag">Analytics</span>
+                  <span class="tech-tag">Anomaly Alerts</span>
+                </div>
+              </article>
+
+              <!-- 19 -->
+              <article class="project-card">
+                <div class="project-card-head">
+                  <span class="project-num">19</span>
+                  <span class="status-badge status-concept">Concept</span>
+                </div>
+                <h4>AI Flood and Forest Fire Early Warning System</h4>
+                <p>Multi-hazard environmental safety concept focused on identifying potential natural disaster indicators—such as flood conditions and forest fire risks—to enable timely early warnings.</p>
+                <div class="tag-list">
+                  <span class="tech-tag">Disaster Safety</span>
+                  <span class="tech-tag">IoT Sensors</span>
+                  <span class="tech-tag">AI Monitoring</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPLORING & BUILDING (Item 20 — Separate Section)
+         ========================================================= -->
+    <section id="exploring" class="section section-alt" aria-labelledby="exploring-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Sandbox &amp; Lab</span>
+          <h2 id="exploring-heading" class="section-title">Exploring &amp; <span class="gradient-text">Building</span></h2>
+          <p class="section-subtitle">
+            Experimental software builds, hardware simulations, and hands-on learning tracks currently shaping my developer toolkit.
+          </p>
+        </div>
+
+        <div class="exploring-grid">
+          <article class="explore-card card-surface">
+            <div class="card-top-row">
+              <span class="explore-label">Web Portfolio</span>
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+            <h3>Personal Developer Portfolio (HTML5 &amp; CSS3)</h3>
+            <p>A fully responsive, zero-JavaScript semantic portfolio crafted with CSS Grid, Flexbox, media queries, and pure-CSS filtering—built for the EdBytes Full Stack Development Internship submission.</p>
+          </article>
+
+          <article class="explore-card card-surface">
+            <div class="card-top-row">
+              <span class="explore-label">Hardware Simulation</span>
+              <span class="status-badge status-in-progress">In Progress</span>
+            </div>
+            <h3>Wokwi ESP32 &amp; Sensor Experiments</h3>
+            <p>Simulating microcontroller circuits, OLED readouts, actuator logic, and multi-sensor alert workflows virtually in Wokwi before moving builds to physical breadboards.</p>
+          </article>
+
+          <article class="explore-card card-surface">
+            <div class="card-top-row">
+              <span class="explore-label">Backend &amp; AI Lab</span>
+              <span class="status-badge status-in-progress">In Progress</span>
+            </div>
+            <h3>Python API &amp; Rapid AI Prototypes</h3>
+            <p>Hands-on experimentation with Flask, FastAPI, and Streamlit to connect AI workflows with clean backend endpoints and simple web interfaces for project demos.</p>
+          </article>
+
+          <article class="explore-card card-surface">
+            <div class="card-top-row">
+              <span class="explore-label">Core Foundations</span>
+              <span class="status-badge status-in-progress">In Progress</span>
+            </div>
+            <h3>Java, SQL &amp; Problem-Solving Practice</h3>
+            <p>Strengthening programming fundamentals, database querying, and algorithmic thinking to stay internship-ready and prepare for full-stack software roles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION
+         ========================================================= -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technical Toolkit</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, embedded hardware platforms, and collaborative strengths I work with across projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card card-surface">
+            <div class="skill-card-head">
+              <div class="icon-box icon-purple" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Java</li>
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card card-surface">
+            <div class="skill-card-head">
+              <div class="icon-box icon-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </article>
+
+          <!-- AI and Software -->
+          <article class="skill-card card-surface">
+            <div class="skill-card-head">
+              <div class="icon-box icon-violet" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <h3>AI and Software</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>AI-powered application development</li>
+              <li>Flask</li>
+              <li>FastAPI</li>
+              <li>Streamlit</li>
+            </ul>
+          </article>
+
+          <!-- Electronics and IoT -->
+          <article class="skill-card card-surface skill-card-wide">
+            <div class="skill-card-head">
+              <div class="icon-box icon-cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </div>
+              <h3>Electronics and IoT</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>ESP32</li>
+              <li>Arduino</li>
+              <li>Embedded Systems</li>
+              <li>Sensors and Actuators</li>
+              <li>IoT</li>
+              <li>Wokwi Simulation</li>
+            </ul>
+          </article>
+
+          <!-- Other Skills -->
+          <article class="skill-card card-surface">
+            <div class="skill-card-head">
+              <div class="icon-box icon-emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Other Skills</h3>
+            </div>
+            <ul class="skill-chips">
+              <li>Problem Solving</li>
+              <li>Teamwork</li>
+              <li>Communication</li>
+              <li>Quick Learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION
+         ========================================================= -->
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic Background</span>
+          <h2 id="education-heading" class="section-title"><span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Strong academic foundation supporting electronics engineering, software development, and continuous technical growth.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker marker-active" aria-hidden="true"></div>
+            <div class="timeline-card card-surface">
+              <div class="timeline-top">
+                <span class="timeline-period">2024 – 2028</span>
+                <span class="score-pill">CGPA: 8.54</span>
+              </div>
+              <h3>B.E. Electronics and Communication Engineering</h3>
+              <p class="timeline-org">V.S.B. Engineering College &bull; Tamil Nadu, India</p>
+              <p class="timeline-desc">
+                Pursuing core electronics, communication, embedded systems, and programming alongside active project building in AI and IoT.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card-surface">
+              <div class="timeline-top">
+                <span class="timeline-period">Higher Secondary</span>
+                <span class="score-pill">82.8%</span>
+              </div>
+              <h3>Higher Secondary Education</h3>
+              <p class="timeline-desc">
+                Built a strong analytical foundation in science and mathematics preparing for engineering studies.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card-surface">
+              <div class="timeline-top">
+                <span class="timeline-period">Secondary</span>
+                <span class="score-pill">86.6%</span>
+              </div>
+              <h3>SSLC</h3>
+              <p class="timeline-desc">
+                Completed secondary school education with consistent academic performance.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HACKATHONS & TECHNICAL ACTIVITIES
+         ========================================================= -->
+    <section id="hackathons" class="section" aria-labelledby="hackathons-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Innovation Journey</span>
+          <h2 id="hackathons-heading" class="section-title">Hackathons &amp; <span class="gradient-text">Technical Activities</span></h2>
+          <p class="section-subtitle">
+            Collaborative ideation, hackathon submissions, and technical project builds focused on real-world challenges.
+          </p>
+        </div>
+
+        <div class="hackathons-grid">
+          <article class="activity-card card-surface">
+            <span class="activity-type">Project Development</span>
+            <h3>Intel Read AI</h3>
+            <p>Designed and developed an AI-powered PDF document learning platform focused on simplified notes, translations, voice reading, quizzes, and doubt clarification.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Hackathon Project</span>
+            <h3>AMD EduShield 360</h3>
+            <p>Worked on an AI-powered campus security project concept aimed at improving college safety through intelligent monitoring and management workflows.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Healthcare Project</span>
+            <h3>NexusTiQ (NexusTiQ 24)</h3>
+            <p>Explored a healthcare triage platform supporting structured patient assessment and intelligent prioritization of healthcare needs.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Environmental Concept</span>
+            <h3>Yuva Yodha</h3>
+            <p>Formulated an AI environmental intelligence network concept pairing ESP32 nodes, LoRa communication, and solar-powered weather monitoring pods.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">UNIVION CHRONOS DE NOVO</span>
+            <h3>FloodMind AI Concept</h3>
+            <p>Developed a hyperlocal flood prediction AI concept leveraging environmental and location-based insights for flood-risk awareness and early warning.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Innovation Challenge</span>
+            <h3>Swiggy Campus Innovation Challenge</h3>
+            <p>Crafted a student-focused food discovery and group-ordering concept helping campus communities discover local restaurants and coordinate shared orders.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Code Astra</span>
+            <h3>BriefReady AI Concept</h3>
+            <p>Proposed an AI requirement analyzer that converts raw client prompts into structured briefs, spots ambiguity, and produces clear clarification questions.</p>
+          </article>
+
+          <article class="activity-card card-surface">
+            <span class="activity-type">Ongoing Practice</span>
+            <h3>Technical Project Development Activities</h3>
+            <p>Continuously prototyping embedded circuits in Wokwi, building web and Python foundations, and documenting technical concepts across software and IoT domains.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="contact-copy">
+            <span class="section-kicker">Get In Touch</span>
+            <h2 id="contact-heading" class="section-title">Let's Build Something <span class="gradient-text">Meaningful</span></h2>
+            <p>
+              I'm actively looking for full-stack software development internships, AI &amp; IoT project collaborations, hackathon teams, and learning opportunities where I can contribute and grow. Feel free to connect on GitHub or LinkedIn!
+            </p>
+            <div class="contact-location">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Tamil Nadu, India &bull; V.S.B. Engineering College</span>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <a href="https://github.com/kavinasivasamy" target="_blank" rel="noopener noreferrer" class="contact-card card-surface">
+              <div class="icon-box icon-purple" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/kavinasivasamy</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/kavina-sivasamy-9b7280379/" target="_blank" rel="noopener noreferrer" class="contact-card card-surface">
+              <div class="icon-box icon-blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">kavina-sivasamy-9b7280379</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- Replace placeholder text with mailto: link once email is added -->
+            <div class="contact-card card-surface contact-placeholder">
+              <div class="icon-box icon-cyan" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">[Add email address]</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span class="brand-text">Kavi<span class="brand-accent">.dev</span></span>
+        </a>
+        <p>Aspiring Software Developer &bull; ECE Student &bull; AI &amp; IoT Enthusiast. Turning ideas into practical technology from Tamil Nadu, India.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#featured">Featured</a>
+        <a href="#projects">All Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#hackathons">Hackathons</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kavi (Kavinasivasamy). Crafted purely with semantic HTML5 &amp; CSS3.</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
